@@ -24,7 +24,7 @@ more_movies = [
   {:title => 'Spirited Away', :rating => 'PG',
     :release_date => '20-Jul-2001'},
   {:title => "Iron Man", :rating => 'PG-13',
-    :release_date => '02-May-2008'},"}
+    :release_date => '02-May-2008'}
 ]
 
 more_movies.each do |movie|
