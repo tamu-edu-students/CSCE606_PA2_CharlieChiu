@@ -4,9 +4,21 @@ class MoviesController < ApplicationController
   # GET /movies or /movies.json
   def index
     # @movies = Movie.all
-    sort_by = params[:sort_by] || session[:sort_by] || 'title' # Default sort by title
-    @movies = Movie.order(sort_by)
+    permitted_sort_columns = %w[title rating release_date]
+
+    sort_by = params[:sort_by] || session[:sort_by] || 'title'
+    sort_by = 'title' unless permitted_sort_columns.include?(sort_by)
+
+    direction = params[:direction] || session[:direction] || 'asc'
+    direction = direction == 'desc' ? 'desc' : 'asc'
+
+    @sort_by = sort_by
+    @direction = direction
+
+    @movies = Movie.order(sort_by => direction.to_sym)
+
     session[:sort_by] = sort_by
+    session[:direction] = direction
   end
 
   # GET /movies/1 or /movies/1.json

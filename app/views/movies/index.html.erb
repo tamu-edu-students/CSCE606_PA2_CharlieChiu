@@ -5,10 +5,31 @@
 <table>
   <thead>
     <tr>
-      <th><%= link_to "Title", movies_path(sort_by: 'title') %></th>
-      <th><%= link_to "Rating", movies_path(sort_by: 'rating') %></th>
-      <th><%= link_to "Release date", movies_path(sort_by: 'release_date') %></th>
-      <th></th>
+      <th>
+        <%= link_to "Title",
+                    movies_path(sort_by: 'title', direction: (@sort_by == 'title' && @direction == 'asc') ? 'desc' : 'asc') %>
+        <% if @sort_by == 'title' %>
+          <%= @direction == 'asc' ? '↑' : '↓' %>
+        <% end %>
+      </th>
+
+      <th>
+        <%= link_to "Rating",
+                    movies_path(sort_by: 'rating', direction: (@sort_by == 'rating' && @direction == 'asc') ? 'desc' : 'asc') %>
+        <% if @sort_by == 'rating' %>
+          <%= @direction == 'asc' ? '↑' : '↓' %>
+        <% end %>
+      </th>
+
+      <th>
+        <%= link_to "Release date",
+                    movies_path(sort_by: 'release_date', direction: (@sort_by == 'release_date' && @direction == 'asc') ? 'desc' : 'asc') %>
+        <% if @sort_by == 'release_date' %>
+          <%= @direction == 'asc' ? '↑' : '↓' %>
+        <% end %>
+      </th>
+
+      <th>Actions</th>
     </tr>
   </thead>
 
@@ -22,6 +43,7 @@
       </tr>
     <% end %>
   </tbody>
+
   <tfoot>
     <tr>
       <td colspan="4">
