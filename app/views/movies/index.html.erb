@@ -5,9 +5,9 @@
 <table>
   <thead>
     <tr>
-      <th>Title</th>
-      <th>Rating</th>
-      <th>Release date</th>
+      <th><%= link_to "Title", movies_path(sort_by: 'title') %></th>
+      <th><%= link_to "Rating", movies_path(sort_by: 'rating') %></th>
+      <th><%= link_to "Release date", movies_path(sort_by: 'release_date') %></th>
       <th></th>
     </tr>
   </thead>
