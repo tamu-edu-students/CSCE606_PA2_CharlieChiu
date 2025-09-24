@@ -117,3 +117,16 @@ td a:hover {
 .page-actions a {
   margin: 0 10px;
 }
+.page-actions form {
+  margin-top: 16px;
+}
+.page-actions button[type="submit"] {
+  background: #7565b4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.2s;
+}
