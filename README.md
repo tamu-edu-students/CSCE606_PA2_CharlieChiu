@@ -26,8 +26,8 @@ Make sure you have the following installed:
 ### Installation
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
+   git clone https://github.com/tamu-edu-students/CSCE606_PA2_CharlieChiu.git
+   cd CSCE606_PA2_CharlieChiu
    ```
 
 2. Install dependencies:
@@ -61,8 +61,7 @@ Make sure you have the following installed:
 ---
 
 ## 📦 Deployment
-The app is deployed on Heroku:  
-👉 [https://csce606pa2charlie-4e1108ec1d78.herokuapp.com/movies](https://csce606pa2charlie-4e1108ec1d78.herokuapp.com/movies)
+The app is deployed on Heroku
 
 
 ---
